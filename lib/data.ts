@@ -404,16 +404,16 @@ export const supportPrograms: SupportProgram[] = [
     logo: "/upstream/buzz.png",
     role: "upstream contributor · reviewer",
     scope: "ACP startup diagnostics · runtime-backed code review",
-    status: "active",
+    status: "closed proposal and review",
     evidence: "https://github.com/block/buzz/pull/3963",
-    evidenceLabel: "open PR #3963",
+    evidenceLabel: "closed PR #3963",
     additionalEvidence: [
       {
         label: "review #3894",
         url: "https://github.com/block/buzz/pull/3894#pullrequestreview-4831913754",
       },
     ],
-    note: "PR #3963 remains under upstream review; authored work is not presented as merged. Arca is not a Block or Buzz maintainer or affiliate.",
+    note: "Buzz closed PR #3963 without merging it on December 10, 2026. Arca independently reviewed PR #3894.",
   },
   {
     name: "Hypersnap / Snapchain",

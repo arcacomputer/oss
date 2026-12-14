@@ -175,8 +175,6 @@ function activeDescription(project: ContributionProject) {
     return "Improving the reliability of agent workflows, remote access, and integrations.";
   if (project.repository === "openclaw/openclaw")
     return "Improving streaming messages so text stays visible in Feishu replies.";
-  if (project.repository === "block/buzz")
-    return "Making ACP startup failures easier to diagnose, alongside upstream code review.";
   return project.description;
 }
 function CurrentProject({ project }: { project: ContributionProject }) {

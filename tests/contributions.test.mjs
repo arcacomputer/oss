@@ -294,7 +294,13 @@ test("committed snapshots expose in-scope upstream projects without legacy curat
   }
   const { supportPrograms } = await import(moduleUrl(dataSource));
   const directory = getContributionDirectory(feed.events, ledger.pullRequests, supportPrograms);
-  assert.deepEqual(directory.active.map((item) => item.name).sort(), ["Apache Kafka", "Buzz", "Django", "Hermes Agent", "OpenClaw"]);
+  const { currentWork } = await import(presentationUrl);
+  const activeRepos = new Set(currentWork(feed.events, ledger.pullRequests).map((event) => event.repository));
+  assert.deepEqual(new Set(directory.active.map((item) => item.repository)), activeRepos);
+  const buzz = directory.past.find((item) => item.repository === "block/buzz");
+  assert.ok(buzz.closedItems.some((item) => item.number === 3963 && !item.evidence.mergeCommit));
+  assert.ok(![...buzz.openItems, ...buzz.mergedItems].some((item) => item.number === 3963));
+  assert.ok(buzz.reviewedItems.some((item) => item.number === 3894));
   assert.ok(directory.past.some((item) => item.name === "elizaOS"));
   assert.ok(!directory.past.some((item) => item.name === "SlimeVR CheeseCake"));
   assert.ok(directory.active.some((item) => item.repository === "apache/kafka"));

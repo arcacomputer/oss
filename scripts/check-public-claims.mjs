@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { reviewEvidence } from "./update-public-activity.mjs";
 import { validateContributionClaims } from "./contribution-claims.mjs";
 
 const licensed = [
@@ -40,7 +41,7 @@ const crabboxMergedPr = {
   headSha: "013974334b62a05b917fd605212175007d97412b",
   mergeCommit: "08a5f9ac92426369c2c3a6fcbdc8669802d41202",
 };
-const buzzOpenPr = {
+const buzzProposal = {
   number: 3963,
   author: "arcabotai",
   headSha: "91d722e905d87d6b32ec3a6928fcbd11bf45fad4",
@@ -49,7 +50,7 @@ const buzzReview = {
   pullRequest: 3894,
   id: 4831913754,
   state: "CHANGES_REQUESTED",
-  commitId: "180dbb825204d4f295c2d322d850611fd8b684e8",
+  reviewedHead: "180dbb825204d4f295c2d322d850611fd8b684e8",
 };
 const clickClackMergeCredits = [
   {
@@ -138,17 +139,19 @@ assert.equal(crabboxPr.user?.login, crabboxMergedPr.author, `Crabbox PR #${crabb
 assert.equal(crabboxPr.head?.sha, crabboxMergedPr.headSha, `Crabbox PR #${crabboxMergedPr.number}: head changed`);
 assert.equal(crabboxPr.merge_commit_sha, crabboxMergedPr.mergeCommit, `Crabbox PR #${crabboxMergedPr.number}: merge commit changed`);
 
-const buzzPr = await github(`repos/block/buzz/pulls/${buzzOpenPr.number}`);
-assert.equal(buzzPr.state, "open", `Buzz PR #${buzzOpenPr.number}: expected open state`);
-assert.equal(buzzPr.user?.login, buzzOpenPr.author, `Buzz PR #${buzzOpenPr.number}: author changed`);
-assert.equal(buzzPr.head?.sha, buzzOpenPr.headSha, `Buzz PR #${buzzOpenPr.number}: head changed`);
+const buzzPr = await github(`repos/block/buzz/pulls/${buzzProposal.number}`);
+assert.equal(buzzPr.state, "closed", `Buzz PR #${buzzProposal.number}: expected closed state`);
+assert.equal(buzzPr.merged_at, null, `Buzz PR #${buzzProposal.number}: expected an unmerged proposal`);
+assert.equal(buzzPr.user?.login, buzzProposal.author, `Buzz PR #${buzzProposal.number}: author changed`);
+assert.equal(buzzPr.head?.sha, buzzProposal.headSha, `Buzz PR #${buzzProposal.number}: head changed`);
 
 const buzzReviews = await github(`repos/block/buzz/pulls/${buzzReview.pullRequest}/reviews`);
 const verifiedBuzzReview = buzzReviews.find((item) => item.id === buzzReview.id);
 assert.ok(verifiedBuzzReview, `Buzz PR #${buzzReview.pullRequest}: Arca review not found`);
 assert.equal(verifiedBuzzReview.user?.login, "arcabotai", `Buzz review #${buzzReview.id}: reviewer changed`);
 assert.equal(verifiedBuzzReview.state, buzzReview.state, `Buzz review #${buzzReview.id}: state changed`);
-assert.equal(verifiedBuzzReview.commit_id, buzzReview.commitId, `Buzz review #${buzzReview.id}: reviewed commit changed`);
+assert.equal(verifiedBuzzReview.html_url, `https://github.com/block/buzz/pull/${buzzReview.pullRequest}#pullrequestreview-${buzzReview.id}`);
+const buzzEvidence = reviewEvidence(verifiedBuzzReview, buzzReview.reviewedHead);
 
 const publicLedger = JSON.parse(
   await githubText("repos/arcabotai/arca-openclaw-contributions/contents/data/openclaw-prs.json?ref=main"),
@@ -314,12 +317,25 @@ assert.ok(
   ),
   "Public activity: merged Crabbox receipt missing",
 );
-assert.ok(
-  activity.events.some(
-    (event) => event.repository === "block/buzz" && event.number === 3963 && event.actor === "arcabotai" && event.state === "open",
-  ),
-  "Public activity: open Buzz PR receipt missing",
-);
+// The feed retains the original opening event. Only the latest state is current.
+const buzzProject = index.supportedProjects.find((project) => project.upstream === "https://github.com/block/buzz");
+const buzzRecord = buzzProject?.pullRequests.find((pr) => pr.url === buzzPr.html_url);
+const reviewRecord = buzzProject?.reviews.find((entry) => entry.url === verifiedBuzzReview.html_url);
+assert.equal(reviewRecord?.reviewedHead, buzzReview.reviewedHead, "Buzz: curated review head changed");
+const reviewEvent = activity.events.find((event) => event.type === "review_submitted" && event.url === verifiedBuzzReview.html_url);
+assert.deepEqual(reviewEvent?.evidence, buzzEvidence, "Buzz: public review evidence changed");
+assert.ok(buzzRecord, "Buzz: missing curated proposal");
+assert.equal(buzzRecord.state, buzzPr.state, "Buzz: stale proposal state");
+assert.equal(buzzRecord.closedAt, buzzPr.closed_at, "Buzz: closure date changed");
+assert.equal(buzzRecord.author, buzzProposal.author, "Buzz: curated author changed");
+assert.equal(buzzRecord.headSha, buzzProposal.headSha, "Buzz: curated head changed");
+const latestBuzz = activity.events.find((event) => event.type === "upstream_pr_state" && event.url === buzzPr.html_url);
+assert.ok(latestBuzz, "Public activity: missing Buzz PR");
+assert.equal(latestBuzz.actor, buzzProposal.author, "Public activity: Buzz author changed");
+assert.equal(latestBuzz.state, buzzPr.state, "Public activity: stale Buzz PR state");
+assert.equal(latestBuzz.occurredAt, buzzPr.closed_at, "Public activity: stale Buzz closure date");
+assert.equal(latestBuzz.evidence?.headSha, buzzProposal.headSha, "Public activity: Buzz head changed");
+assert.equal(latestBuzz.evidence?.mergeCommit, null, "Public activity: closed Buzz PR must have no merge");
 assert.deepEqual(
   activity.events
     .filter((event) => event.type === "upstream_credit" && event.repository === "openclaw/clickclack")
@@ -341,7 +357,7 @@ assert.ok(
 console.log(
   `Verified ${licensed.length} licensed repositories, at least ${Object.values(elizaMergedBaseline).reduce((sum, count) => sum + count, 0)} merged elizaOS PRs, ` +
     `${prs.length} sampled OpenClaw PR records, ` +
-    `1 merged founder PR, 1 merged Crabbox PR, 1 open Buzz PR, ${publicLedger.pullRequests.length} live ledger records, ` +
+    `1 merged founder PR, 1 merged Crabbox PR, 1 closed unmerged Buzz PR, ${publicLedger.pullRequests.length} live ledger records, ` +
     `${activity.events.length} public activity events, ${clickClackMergeCredits.length} merged ClickClack co-author credits, ` +
     `${incorporated.creditedMerges} verified replacement credits, ${incorporated.manualIntegrations} manual integrations, and 2 upstream reviews.`,
 );

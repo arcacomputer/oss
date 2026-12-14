@@ -76,7 +76,7 @@ export const contributionDescriptions: Record<string, string> = {
   "farcasterorg/hypersnap":
     "Independent operator tools for diagnostics and safe repair, plus an upstream review covering security and correctness.",
   "block/buzz":
-    "Clearer agent startup diagnostics and code review backed by runtime checks. The diagnostics pull request remains under review in our snapshot.",
+    "Reviewed runtime behavior and proposed clearer agent startup errors. The diagnostics proposal closed without a merge.",
 };
 
 // Accepted work only. These labels do not imply that all proposals were merged.

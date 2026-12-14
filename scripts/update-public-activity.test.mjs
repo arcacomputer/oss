@@ -5,6 +5,7 @@ import {
   collectCredits,
   collectPullRequests,
   collectReviews,
+  reviewEvidence,
   github,
   isInternalRepository,
   mergeEvents,
@@ -271,6 +272,16 @@ test("curated PR receipts supplement search only for tracked authors within the 
   });
   assert.deepEqual(requested, ["/repos/openclaw/openclaw/pulls/1", "/repos/openclaw/openclaw/pulls/5"]);
   assert.deepEqual(events.map(({ number }) => number), [1]);
+});
+
+test("a missing commit link requires an exact review citation and cannot mask a mismatched commit", () => {
+  const head = "a".repeat(40);
+  const review = { id: 42, commit_id: null, body: "At exact head `" + head + "`, the test fails." };
+  assert.deepEqual(reviewEvidence(review, head), { reviewId: 42, commitId: null, headInReviewBody: head });
+  assert.deepEqual(reviewEvidence({ ...review, commit_id: head }, head), { reviewId: 42, commitId: head });
+  assert.throws(() => reviewEvidence({ ...review, commit_id: "b".repeat(40) }, head), /cannot be verified/);
+  assert.throws(() => reviewEvidence({ ...review, body: "Unrelated SHA " + head }, head), /cannot be verified/);
+  assert.throws(() => reviewEvidence({ ...review, body: null }, head), /cannot be verified/);
 });
 
 test("curated reviews require a tracked reviewer and a submission within their cutoff", async () => {

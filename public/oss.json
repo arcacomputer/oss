@@ -219,7 +219,9 @@
       "pullRequests": [
         {
           "url": "https://github.com/block/buzz/pull/3963",
-          "state": "open",
+          "author": "arcabotai",
+          "state": "closed",
+          "closedAt": "2026-12-10T23:26:46Z",
           "headSha": "91d722e905d87d6b32ec3a6928fcbd11bf45fad4"
         }
       ],
@@ -227,7 +229,7 @@
         {
           "url": "https://github.com/block/buzz/pull/3894#pullrequestreview-4831913754",
           "state": "CHANGES_REQUESTED",
-          "commitId": "180dbb825204d4f295c2d322d850611fd8b684e8"
+          "reviewedHead": "180dbb825204d4f295c2d322d850611fd8b684e8"
         }
       ],
       "affiliated": false
