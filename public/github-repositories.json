@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-18T07:28:43Z",
+  "checkedAt": "2026-12-14T15:19:30Z",
   "sources": [
     {
       "login": "felirami",
       "type": "user",
-      "publicRepositoryCount": 80
+      "publicRepositoryCount": 83
     },
     {
       "login": "arcabotai",
       "type": "user",
-      "publicRepositoryCount": 67
+      "publicRepositoryCount": 68
     },
     {
       "login": "arcacomputer",
@@ -790,6 +790,20 @@
       "licenseUrl": "https://api.github.com/licenses/bsd-3-clause"
     },
     {
+      "name": "pequalnp-proofs",
+      "repository": "arcabotai/pequalnp-proofs",
+      "url": "https://github.com/arcabotai/pequalnp-proofs",
+      "owner": "arcabotai",
+      "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+      "visibility": "public",
+      "fork": true,
+      "archived": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-11-27T00:47:26Z",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://api.github.com/licenses/apache-2.0"
+    },
+    {
       "name": "poidhmp",
       "repository": "arcabotai/poidhmp",
       "url": "https://github.com/arcabotai/poidhmp",
@@ -1210,6 +1224,20 @@
       "licenseUrl": null
     },
     {
+      "name": "apagon-santiago",
+      "repository": "felirami/apagon-santiago",
+      "url": "https://github.com/felirami/apagon-santiago",
+      "owner": "felirami",
+      "description": "APAGÓN, a live multiplayer game for Supabase Builder Day Santiago",
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-12-10T23:58:47Z",
+      "license": null,
+      "licenseUrl": null
+    },
+    {
       "name": "Application-Yaga",
       "repository": "felirami/Application-Yaga",
       "url": "https://github.com/felirami/Application-Yaga",
@@ -1306,6 +1334,20 @@
       "createdAt": "2026-06-10T09:56:52Z",
       "license": null,
       "licenseUrl": null
+    },
+    {
+      "name": "cerebras-video-demos",
+      "repository": "felirami/cerebras-video-demos",
+      "url": "https://github.com/felirami/cerebras-video-demos",
+      "owner": "felirami",
+      "description": "Make on-brand Cerebras demo videos (Cerebras vs GPU side by side) from a storyboard or an agent's run. Kimi K3.1 Pro hackathon kit.",
+      "visibility": "public",
+      "fork": true,
+      "archived": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-11-21T19:19:31Z",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://api.github.com/licenses/apache-2.0"
     },
     {
       "name": "chatgpt-bj",
@@ -1570,6 +1612,20 @@
       "archived": false,
       "defaultBranch": "main",
       "createdAt": "2026-05-07T23:08:40Z",
+      "license": null,
+      "licenseUrl": null
+    },
+    {
+      "name": "halo",
+      "repository": "felirami/halo",
+      "url": "https://github.com/felirami/halo",
+      "owner": "felirami",
+      "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+      "visibility": "public",
+      "fork": true,
+      "archived": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-12-02T22:55:00Z",
       "license": null,
       "licenseUrl": null
     },

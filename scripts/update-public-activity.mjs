@@ -373,6 +373,21 @@ export async function collectManualIntegrations(index, options = {}) {
   return [...events.values()];
 }
 
+// GitHub can drop the commit link for an old review. Keep a SHA cited by
+// the reviewer distinct from a commit ID returned by the API.
+export function reviewEvidence(review, reviewedHead) {
+  const evidence = { reviewId: review.id, commitId: review.commit_id };
+  if (!reviewedHead || review.commit_id === reviewedHead) return evidence;
+  if (
+    review.commit_id === null &&
+    /^[0-9a-f]{40}$/.test(reviewedHead) &&
+    review.body?.includes("At exact head `" + reviewedHead + "`")
+  ) {
+    return { ...evidence, headInReviewBody: reviewedHead };
+  }
+  throw new Error(`${review.html_url}: reviewed head cannot be verified`);
+}
+
 export async function collectReviews(index, options = {}) {
   const githubImpl = options.githubImpl || github;
   const identities = identitiesByLogin(index);
@@ -403,7 +418,7 @@ export async function collectReviews(index, options = {}) {
         actor: review.user.login,
         role: "reviewer",
         state: review.state.toLowerCase(),
-        evidence: { reviewId: review.id, commitId: review.commit_id },
+        evidence: reviewEvidence(review, expected.reviewedHead),
       });
     }
   }

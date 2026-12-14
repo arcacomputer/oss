@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-17T20:55:47Z",
-  "checkedAt": "2026-11-18T07:28:38Z",
+  "generatedAt": "2026-12-14T15:19:26Z",
+  "checkedAt": "2026-12-14T15:19:26Z",
   "cadence": "every 6 hours",
   "source": {
     "identities": [
@@ -27,6 +27,468 @@
     }
   },
   "events": [
+    {
+      "id": "github:pr:block/buzz:3963:closed",
+      "type": "upstream_pr_state",
+      "project": "buzz",
+      "repository": "block/buzz",
+      "number": 3963,
+      "title": "fix(acp): clarify pool worker startup errors",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/block/buzz/pull/3963",
+      "occurredAt": "2026-12-10T23:26:46Z",
+      "createdAt": "2026-07-31T17:34:55Z",
+      "updatedAt": "2026-12-10T23:26:46Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "91d722e905d87d6b32ec3a6928fcbd11bf45fad4",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:164586:merged",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 164586,
+      "title": "fix(gateway): fence pending-turn drain on run generation",
+      "summary": "Merged upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/164586",
+      "occurredAt": "2026-12-08T00:38:07Z",
+      "createdAt": "2026-12-05T15:04:17Z",
+      "updatedAt": "2026-12-08T00:38:07Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "merged",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "044b75715747a52a437ef814d3de8976ca90d4dc",
+        "mergeCommit": "544269c35148941d843d15018d145d9d1f4112a0"
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:163971:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 163971,
+      "title": "fix(gateway): a bundled platform env module that fails to import is skipped, not fatal",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/163971",
+      "occurredAt": "2026-12-04T16:40:37Z",
+      "createdAt": "2026-12-04T07:55:22Z",
+      "updatedAt": "2026-12-04T16:40:37Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "6da2c171719147516e7712aa61c6b0129098a8d1",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:159784:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 159784,
+      "title": "fix(gateway): a completion queued behind a one-shot turn is a note, not a second turn",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/159784",
+      "occurredAt": "2026-12-04T07:55:03Z",
+      "createdAt": "2026-11-24T20:48:15Z",
+      "updatedAt": "2026-12-04T07:55:04Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "57cc96849d33aa8389489e70f0745e691d3678b4",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:162492:open",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 162492,
+      "title": "fix(gateway): a standalone gateway hosting another profile keeps its .env-only platforms",
+      "summary": "Opened upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/162492",
+      "occurredAt": "2026-12-01T15:46:20Z",
+      "createdAt": "2026-12-01T15:46:20Z",
+      "updatedAt": "2026-12-01T15:48:05Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "8b3af8fd8d39d69de360e9a447510227f221cfbe",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:162491:open",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 162491,
+      "title": "fix(build): the payload launcher answers --print-runtime-command like the store launcher",
+      "summary": "Opened upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/162491",
+      "occurredAt": "2026-12-01T15:46:09Z",
+      "createdAt": "2026-12-01T15:46:09Z",
+      "updatedAt": "2026-12-01T20:17:49Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "c6c6a9941555094314ba1eb78c09387c6be4cf1d",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:138489:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 138489,
+      "title": "fix(compression): omit stored api_key on fallen-back summary route (#138469)",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/138489",
+      "occurredAt": "2026-11-30T23:46:57Z",
+      "createdAt": "2026-10-14T16:32:14Z",
+      "updatedAt": "2026-12-01T00:13:44Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "27511cbcb65973297bb06612fb8f11f6d0c67a65",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:161620:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 161620,
+      "title": "fix(update): reap passive downgrade probes when their caller exits",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/161620",
+      "occurredAt": "2026-11-30T22:45:14Z",
+      "createdAt": "2026-11-29T23:23:54Z",
+      "updatedAt": "2026-11-30T22:45:14Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "583f13b5f4d2f1ca2fbee9a3278c10e41d9ab8f9",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:openclaw/openclaw:196089:merged",
+      "type": "upstream_pr_state",
+      "project": "openclaw",
+      "repository": "openclaw/openclaw",
+      "number": 196089,
+      "title": "fix: conversation listing with thousands of Slack conversations blocks the Gateway main thread",
+      "summary": "Merged upstream",
+      "url": "https://github.com/openclaw/openclaw/pull/196089",
+      "occurredAt": "2026-11-30T06:58:46Z",
+      "createdAt": "2026-11-09T15:59:19Z",
+      "updatedAt": "2026-11-30T06:59:00Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "merged",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "6a28f2030684bb2465c50209b9955ba898476aa1",
+        "mergeCommit": "122cac7d494f24af15a173c371a0d79ec7c3b9fe"
+      }
+    },
+    {
+      "id": "github:pr:rafaelmoreiraai/hermes-agent:1:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "rafaelmoreiraai/hermes-agent",
+      "number": 1,
+      "title": "fix(update): reap downgrade probes when their caller exits",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/rafaelmoreiraai/hermes-agent/pull/1",
+      "occurredAt": "2026-11-29T23:24:12Z",
+      "createdAt": "2026-11-29T23:12:51Z",
+      "updatedAt": "2026-11-29T23:24:12Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "93324e6f0e27a3d2d8a86c06d725eea4a07bb32d",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:158110:merged",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 158110,
+      "title": "fix(update): a locked state.db is never rolled back to an old snapshot",
+      "summary": "Merged upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/158110",
+      "occurredAt": "2026-11-29T05:03:38Z",
+      "createdAt": "2026-11-20T04:52:26Z",
+      "updatedAt": "2026-11-29T05:16:48Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "merged",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "1897d9923d8b6290f37c0f4b9d554d40033f1285",
+        "mergeCommit": "dd1034d7c1f6f72c5ca52ae9b93bf6a22cd7816e"
+      }
+    },
+    {
+      "id": "github:pr:open-goat/pequalnp-proofs:42369:merged",
+      "type": "upstream_pr_state",
+      "project": "pequalnp-proofs",
+      "repository": "open-goat/pequalnp-proofs",
+      "number": 42369,
+      "title": "L-meta-25927",
+      "summary": "Merged upstream",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/42369",
+      "occurredAt": "2026-11-27T18:22:25Z",
+      "createdAt": "2026-11-27T18:09:22Z",
+      "updatedAt": "2026-11-27T18:22:25Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "merged",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "538a98b30305ee85295ea14430fc77a741d20659",
+        "mergeCommit": "1fa449476353a19cf20a3d091ec6c856b4698b1e"
+      }
+    },
+    {
+      "id": "github:pr:farcasterorg/hypersnap:103:open",
+      "type": "upstream_pr_state",
+      "project": "hypersnap",
+      "repository": "farcasterorg/hypersnap",
+      "number": 103,
+      "title": "Harden public API against DoS and SSRF",
+      "summary": "Opened upstream",
+      "url": "https://github.com/farcasterorg/hypersnap/pull/103",
+      "occurredAt": "2026-11-25T05:26:55Z",
+      "createdAt": "2026-11-25T05:26:55Z",
+      "updatedAt": "2026-11-26T13:36:19Z",
+      "actor": "felirami",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "felirami",
+        "headSha": "94b6a3bfa881e2c3c36ab9c694e3a9563e3ec74e",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:149172:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 149172,
+      "title": "fix(gateway): end non-retryable API-error echo burn loop",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/149172",
+      "occurredAt": "2026-11-24T20:47:33Z",
+      "createdAt": "2026-11-05T00:41:52Z",
+      "updatedAt": "2026-11-24T20:47:33Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "b1da0fd69c1e53f5792eb21589fd3f0c05230135",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:igneelsaphira/kuro-postales-de-chile:2:open",
+      "type": "upstream_pr_state",
+      "project": "kuro-postales-de-chile",
+      "repository": "igneelsaphira/kuro-postales-de-chile",
+      "number": 2,
+      "title": "Separa el prototipo web y la alpha v0.2 en Godot",
+      "summary": "Opened upstream",
+      "url": "https://github.com/igneelsaphira/kuro-postales-de-chile/pull/2",
+      "occurredAt": "2026-11-21T05:22:03Z",
+      "createdAt": "2026-11-21T05:22:03Z",
+      "updatedAt": "2026-11-21T05:22:03Z",
+      "actor": "felirami",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "felirami",
+        "headSha": "f0c74f54f9e0d2dcde8e497c3a2918f9760e08a5",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:158126:open",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 158126,
+      "title": "fix(gateway): wait out ensure's own service stop and name the right fix for a stale unit",
+      "summary": "Opened upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/158126",
+      "occurredAt": "2026-11-20T06:03:51Z",
+      "createdAt": "2026-11-20T06:03:51Z",
+      "updatedAt": "2026-11-20T08:34:25Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "25dbf98b8a0c3610591694f199ecc258d17e32ba",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:153668:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 153668,
+      "title": "fix(gateway): apply Feishu sender admission to reaction events",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/153668",
+      "occurredAt": "2026-11-20T06:03:32Z",
+      "createdAt": "2026-11-11T17:09:10Z",
+      "updatedAt": "2026-11-20T06:03:32Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "933b0ad42087f39316a0373a28368c6e2bbe4b8b",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:158110:open",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 158110,
+      "title": "fix(update): a locked state.db is never rolled back to an old snapshot",
+      "summary": "Opened upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/158110",
+      "occurredAt": "2026-11-20T04:52:26Z",
+      "createdAt": "2026-11-20T04:52:26Z",
+      "updatedAt": "2026-11-20T05:49:40Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "c3560e81c55763219d893290d8732db5c742d03c",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:150275:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 150275,
+      "title": "fix(cli): state DB verify lock≠corrupt + snapshot-scoped restore",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/150275",
+      "occurredAt": "2026-11-20T04:52:21Z",
+      "createdAt": "2026-11-06T20:38:42Z",
+      "updatedAt": "2026-11-20T04:52:39Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "b107e1d3fafc44c8c38795a5c70016e583c55e68",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:openclaw/openclaw:195358:closed",
+      "type": "upstream_pr_state",
+      "project": "openclaw",
+      "repository": "openclaw/openclaw",
+      "number": 195358,
+      "title": "fix: queued follow-up goes unanswered after a delayed /stop or /status",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/openclaw/openclaw/pull/195358",
+      "occurredAt": "2026-11-18T16:30:33Z",
+      "createdAt": "2026-11-08T19:07:26Z",
+      "updatedAt": "2026-11-18T16:30:33Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "dffb68ab5740946e8b52ddbc78067346fd003df4",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:157326:open",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 157326,
+      "title": "fix(gateway): a generic s6-overlay container uses normal startup, not Hermes's s6 slots (GW-35, salvage #143022)",
+      "summary": "Opened upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/157326",
+      "occurredAt": "2026-11-18T09:23:36Z",
+      "createdAt": "2026-11-18T09:23:36Z",
+      "updatedAt": "2026-11-19T08:31:26Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "63708ee201d24cfa4c30a1d9c48909dfe65d1ec6",
+        "mergeCommit": null
+      }
+    },
+    {
+      "id": "github:pr:NousResearch/hermes-agent:145435:closed",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 145435,
+      "title": "fix(cli): charge the owed source-completion tail before it runs",
+      "summary": "Closed upstream without merge",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/145435",
+      "occurredAt": "2026-11-18T09:01:53Z",
+      "createdAt": "2026-10-27T07:51:44Z",
+      "updatedAt": "2026-11-30T12:14:59Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "closed",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "b675ebbc430ad4288cc6ff0d4cd0a1d2e50e0325",
+        "mergeCommit": null
+      }
+    },
     {
       "id": "github:pr:NousResearch/hermes-agent:153910:merged",
       "type": "upstream_pr_state",
@@ -66,27 +528,6 @@
       "evidence": {
         "author": "arcabotai",
         "headSha": "948893012f4c9e59f22027be71c6cdcf04e17984",
-        "mergeCommit": null
-      }
-    },
-    {
-      "id": "github:pr:NousResearch/hermes-agent:145435:closed",
-      "type": "upstream_pr_state",
-      "project": "hermes-agent",
-      "repository": "NousResearch/hermes-agent",
-      "number": 145435,
-      "title": "fix(cli): charge the owed source-completion tail before it runs",
-      "summary": "Closed upstream without merge",
-      "url": "https://github.com/NousResearch/hermes-agent/pull/145435",
-      "occurredAt": "2026-11-11T20:33:50Z",
-      "createdAt": "2026-10-27T07:51:44Z",
-      "updatedAt": "2026-11-11T20:33:51Z",
-      "actor": "arcabotai",
-      "role": "author",
-      "state": "closed",
-      "evidence": {
-        "author": "arcabotai",
-        "headSha": "b675ebbc430ad4288cc6ff0d4cd0a1d2e50e0325",
         "mergeCommit": null
       }
     },
@@ -143,13 +584,13 @@
       "url": "https://github.com/openclaw/openclaw/pull/196773",
       "occurredAt": "2026-11-10T17:34:13Z",
       "createdAt": "2026-11-10T17:34:13Z",
-      "updatedAt": "2026-11-17T18:02:25Z",
+      "updatedAt": "2026-12-10T04:35:06Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
       "evidence": {
         "author": "arcabotai",
-        "headSha": "6f31ca28fa29229ed2cb6d6d95cca4145d264e63",
+        "headSha": "2ae086ac175080c34e7e3e25187c1a38901b58ea",
         "mergeCommit": null
       }
     },
@@ -164,13 +605,13 @@
       "url": "https://github.com/openclaw/openclaw/pull/196215",
       "occurredAt": "2026-11-09T19:35:05Z",
       "createdAt": "2026-11-09T19:35:05Z",
-      "updatedAt": "2026-11-16T20:11:15Z",
+      "updatedAt": "2026-12-11T20:41:59Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
       "evidence": {
         "author": "arcabotai",
-        "headSha": "416ef5ca4d2e10c1b25325b221dd0b9faac28273",
+        "headSha": "94730b89bdcb92e8285c395908d6e8ec28fab18e",
         "mergeCommit": null
       }
     },
@@ -416,7 +857,7 @@
       "url": "https://github.com/NousResearch/hermes-agent/pull/149172",
       "occurredAt": "2026-11-05T00:41:52Z",
       "createdAt": "2026-11-05T00:41:52Z",
-      "updatedAt": "2026-11-10T07:46:42Z",
+      "updatedAt": "2026-11-22T05:53:26Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
@@ -1239,7 +1680,7 @@
       "url": "https://github.com/NousResearch/hermes-agent/pull/138489",
       "occurredAt": "2026-10-14T16:32:14Z",
       "createdAt": "2026-10-14T16:32:14Z",
-      "updatedAt": "2026-11-11T00:26:28Z",
+      "updatedAt": "2026-11-22T06:01:31Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
@@ -3266,7 +3707,8 @@
       "state": "changes_requested",
       "evidence": {
         "reviewId": 4831913754,
-        "commitId": "180dbb825204d4f295c2d322d850611fd8b684e8"
+        "commitId": null,
+        "headInReviewBody": "180dbb825204d4f295c2d322d850611fd8b684e8"
       }
     },
     {

@@ -49,6 +49,8 @@ A failed refresh leaves the last committed public snapshots intact. `lib/data.ts
 
 ## Development
 
+Use Node.js 22.23.4 or newer. Astro requires this patch level. The npm override pins the CSS selector parser used by SVGO and css-select to 8.1.0. Recheck the override when both packages accept a patched parser directly.
+
 ```bash
 npm install
 npm run dev
