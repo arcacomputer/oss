@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-14T15:19:30Z",
+  "checkedAt": "2026-12-15T13:57:05Z",
   "sources": [
     {
       "login": "felirami",
       "type": "user",
-      "publicRepositoryCount": 83
+      "publicRepositoryCount": 84
     },
     {
       "login": "arcabotai",
@@ -1430,6 +1430,20 @@
       "archived": false,
       "defaultBranch": "main",
       "createdAt": "2023-09-06T22:39:39Z",
+      "license": null,
+      "licenseUrl": null
+    },
+    {
+      "name": "cs16-web",
+      "repository": "felirami/cs16-web",
+      "url": "https://github.com/felirami/cs16-web",
+      "owner": "felirami",
+      "description": "CS 1.6-inspired browser FPS on de_dust2 — Three.js, procedural art & audio, bots, full arsenal",
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-12-15T02:21:18Z",
       "license": null,
       "licenseUrl": null
     },
