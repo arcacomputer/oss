@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:05:16Z",
-  "checkedAt": "2026-12-18T12:45:38Z",
+  "generatedAt": "2026-12-18T21:59:41Z",
+  "checkedAt": "2026-12-18T21:59:41Z",
   "cadence": "every 6 hours",
   "source": {
     "identities": [
@@ -27,6 +27,27 @@
     }
   },
   "events": [
+    {
+      "id": "github:pr:NousResearch/hermes-agent:172690:open",
+      "type": "upstream_pr_state",
+      "project": "hermes-agent",
+      "repository": "NousResearch/hermes-agent",
+      "number": 172690,
+      "title": "fix(desktop): stop calling dashboard terminals too old",
+      "summary": "Opened upstream",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/172690",
+      "occurredAt": "2026-12-18T17:54:10Z",
+      "createdAt": "2026-12-18T17:54:10Z",
+      "updatedAt": "2026-12-18T18:08:44Z",
+      "actor": "arcabotai",
+      "role": "author",
+      "state": "open",
+      "evidence": {
+        "author": "arcabotai",
+        "headSha": "e50d5170cfbbedd14e222761d096c11f97dfa1d5",
+        "mergeCommit": null
+      }
+    },
     {
       "id": "github:pr:block/buzz:3963:closed",
       "type": "upstream_pr_state",
@@ -584,13 +605,13 @@
       "url": "https://github.com/openclaw/openclaw/pull/196773",
       "occurredAt": "2026-11-10T17:34:13Z",
       "createdAt": "2026-11-10T17:34:13Z",
-      "updatedAt": "2026-12-17T14:36:33Z",
+      "updatedAt": "2026-12-18T14:42:24Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
       "evidence": {
         "author": "arcabotai",
-        "headSha": "deebb9f0f6505ecc22ec281ffc1132ae0dc43fdc",
+        "headSha": "9906f4c0554b06731c505af4e4fdb76f8075095e",
         "mergeCommit": null
       }
     },
