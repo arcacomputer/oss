@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:59:41Z",
-  "checkedAt": "2026-12-19T12:07:18Z",
+  "generatedAt": "2026-12-19T17:04:50Z",
+  "checkedAt": "2026-12-19T17:04:50Z",
   "cadence": "every 6 hours",
   "source": {
     "identities": [
@@ -668,13 +668,13 @@
       "url": "https://github.com/openclaw/openclaw/pull/195900",
       "occurredAt": "2026-11-09T10:27:05Z",
       "createdAt": "2026-11-09T10:27:05Z",
-      "updatedAt": "2026-11-10T04:55:17Z",
+      "updatedAt": "2026-12-19T14:45:18Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
       "evidence": {
         "author": "arcabotai",
-        "headSha": "bfa260bc37374cfb6cda2310a3fe0153839b0b06",
+        "headSha": "96af5d84323d18990d690b5d6a3431155f8a5e42",
         "mergeCommit": null
       }
     },
