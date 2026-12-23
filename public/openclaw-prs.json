@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T22:24:50Z",
-  "checkedAt": "2026-12-22T22:24:50Z",
+  "generatedAt": "2026-12-23T02:52:29Z",
+  "checkedAt": "2026-12-23T02:52:29Z",
   "source": "https://github.com/openclaw/openclaw",
-  "upstreamGeneratedAt": "2026-12-20T21:41:57+00:00",
+  "upstreamGeneratedAt": "2026-12-22T23:14:07+00:00",
   "authors": [
     {
       "login": "arcabotai",
@@ -88,8 +88,8 @@
       "headSha": "11f64f4e94eedbf56bb478c93a815df9bef660b8",
       "baseSha": "34b7c51ce0b7ec681e3b52d54128bd5c0a1b9759",
       "mergeCommit": null,
-      "ratingLabel": "🦪 silver shellfish",
-      "statusLabel": "📣 needs proof",
+      "ratingLabel": "🦞 diamond lobster",
+      "statusLabel": "👀 ready for maintainer look",
       "arca": {}
     },
     {
