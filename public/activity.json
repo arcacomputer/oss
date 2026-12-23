@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T23:06:51Z",
-  "checkedAt": "2026-12-23T13:49:12Z",
+  "generatedAt": "2026-12-23T22:56:48Z",
+  "checkedAt": "2026-12-23T22:56:48Z",
   "cadence": "every 6 hours",
   "source": {
     "identities": [
@@ -143,13 +143,13 @@
       "url": "https://github.com/NousResearch/hermes-agent/pull/162492",
       "occurredAt": "2026-12-01T15:46:20Z",
       "createdAt": "2026-12-01T15:46:20Z",
-      "updatedAt": "2026-12-19T17:12:24Z",
+      "updatedAt": "2026-12-23T17:19:11Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
       "evidence": {
         "author": "arcabotai",
-        "headSha": "0547b7af996096e6c10004291e42af6e366a05b3",
+        "headSha": "d6005cbedd14f5f835803b730fe754dbd10bd433",
         "mergeCommit": null
       }
     },
@@ -605,7 +605,7 @@
       "url": "https://github.com/openclaw/openclaw/pull/196773",
       "occurredAt": "2026-11-10T17:34:13Z",
       "createdAt": "2026-11-10T17:34:13Z",
-      "updatedAt": "2026-12-18T14:42:24Z",
+      "updatedAt": "2026-12-23T15:20:28Z",
       "actor": "arcabotai",
       "role": "author",
       "state": "open",
