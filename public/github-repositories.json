@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T19:51:20Z",
+  "checkedAt": "2027-01-01T06:55:01Z",
   "sources": [
     {
       "login": "felirami",
       "type": "user",
-      "publicRepositoryCount": 84
+      "publicRepositoryCount": 85
     },
     {
       "login": "arcabotai",
@@ -2342,6 +2342,20 @@
       "createdAt": "2023-12-06T08:01:44Z",
       "license": null,
       "licenseUrl": null
+    },
+    {
+      "name": "TrayScope",
+      "repository": "felirami/TrayScope",
+      "url": "https://github.com/felirami/TrayScope",
+      "owner": "felirami",
+      "description": "Windows tray widgets, pinnable system monitors, temperature history and local gaming session comparisons. Built with C# and WPF.",
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "createdAt": "2027-01-01T00:22:16Z",
+      "license": "MIT",
+      "licenseUrl": "https://api.github.com/licenses/mit"
     },
     {
       "name": "voicecraft",
