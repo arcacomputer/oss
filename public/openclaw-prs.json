@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T08:28:55Z",
-  "checkedAt": "2027-01-02T08:28:55Z",
+  "generatedAt": "2027-01-02T15:46:54Z",
+  "checkedAt": "2027-01-02T15:46:54Z",
   "source": "https://github.com/openclaw/openclaw",
   "upstreamGeneratedAt": "2027-01-02T06:36:42+00:00",
   "authors": [
@@ -82,7 +82,7 @@
       "state": "open",
       "draft": false,
       "createdAt": "2026-11-09T10:27:05Z",
-      "updatedAt": "2026-12-22T15:03:40Z",
+      "updatedAt": "2027-01-02T09:25:12Z",
       "closedAt": null,
       "mergedAt": null,
       "headSha": "11f64f4e94eedbf56bb478c93a815df9bef660b8",
